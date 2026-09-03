@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>サポート｜yaruki</title>
+    <meta name="description" content="yaruki のお問い合わせ窓口と、よくある質問（GitHub連携、通知、同期、データ削除）。">
+    <link rel="canonical" href="https://yuta-u-tech.github.io/Supports/apps/yaruki/">
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="サポート｜yaruki">
+    <meta property="og:description" content="yaruki のお問い合わせとよくある質問。">
+    <meta property="og:url" content="https://yuta-u-tech.github.io/Supports/apps/yaruki/">
+    <meta property="og:image" content="https://yuta-u-tech.github.io/Supports/assets/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  </head>
+  <body>
+    <header class="nav">
+      <div class="nav-inner">
+        <a class="nav-brand" href="../../">
+          <span class="nav-logo" aria-hidden="true">S</span>
+          <span class="nav-name">Supports</span>
+        </a>
+        <nav class="nav-links" aria-label="アプリ内ナビゲーション">
+          <a href="./" aria-current="page">サポート</a>
+          <a href="privacy/">プライバシー</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <p class="eyebrow reveal reveal-1">Support</p>
+          <h1 class="hero-title reveal reveal-2"><span class="gradient-text">サポート</span></h1>
+          <p class="hero-lead reveal reveal-3">
+            yaruki の使い方や不具合について、お問い合わせ先とよくある質問をまとめています。
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <header class="section-head reveal reveal-1">
+            <p class="label">Contact</p>
+            <h2>お問い合わせ</h2>
+            <p class="section-sub">
+              不具合のご報告・ご要望は、メールでお気軽にどうぞ。通常2〜3日以内に返信します。
+            </p>
+          </header>
+
+          <div class="contact reveal reveal-2">
+            <a class="btn btn-primary" href="mailto:yutautech@gmail.com?subject=yaruki%20%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで問い合わせる</a>
+            <a class="contact-mail" href="mailto:yutautech@gmail.com">yutautech@gmail.com</a>
+          </div>
+
+          <p class="note reveal reveal-3">
+            スムーズな対応のため、<strong>端末名（例: iPhone 15）・iOS のバージョン・発生手順・発生日時</strong>を添えていただけると助かります。
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <header class="section-head reveal reveal-1">
+            <p class="label">FAQ</p>
+            <h2>よくある質問</h2>
+            <p class="section-sub">
+              先にこちらをご確認いただくと、すぐに解決できることがあります。
+            </p>
+          </header>
+
+          <div class="faq reveal reveal-2">
+            <details>
+              <summary>GitHub でログインできない</summary>
+              <div class="faq-a">
+                <p>
+                  yaruki は GitHub の Device Flow でログインします。アプリに表示されたコードを、開いたブラウザの
+                  <code>github.com/login/device</code> 画面で入力し、認可してください。認可後は自動的にアプリへ戻ります。
+                </p>
+                <p>
+                  うまくいかない場合は、ブラウザで GitHub に一度ログインし直してから、もう一度お試しください。
+                </p>
+              </div>
+            </details>
+
+            <details>
+              <summary>タスクが他の端末に同期されない</summary>
+              <div class="faq-a">
+                <p>
+                  yaruki は同期先に選んだ GitHub の private リポジトリを介してタスクをやり取りします。すべての端末で同じリポジトリを選択しているかご確認ください。
+                </p>
+                <p>
+                  オフライン中に作成・編集したタスクは端末内に保持され、次に接続できたときに自動で送信されます。
+                </p>
+              </div>
+            </details>
+
+            <details>
+              <summary>締切の通知が来ない</summary>
+              <div class="faq-a">
+                <p>
+                  「設定 → yaruki → 通知」で通知が許可されているかご確認ください。iOS の仕様上、同時に予約できる通知は端末全体で 64 件までのため、締切が多い場合は近い順から優先して予約されます。
+                </p>
+              </div>
+            </details>
+
+            <details>
+              <summary>アプリのデータを削除したい</summary>
+              <div class="faq-a">
+                <p>
+                  アプリをアンインストールすると、端末内に保存されたタスクのコピーと GitHub のログイン情報は削除されます。同期先の GitHub リポジトリ自体は残るため、不要であればリポジトリ側も削除してください。
+                </p>
+              </div>
+            </details>
+
+            <details>
+              <summary>対応している端末・iOS は？</summary>
+              <div class="faq-a">
+                <p>
+                  iPhone でご利用いただけます。動作は <strong>iOS 17.0 以降</strong>で保証しています。
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© 2026 Yuta Ueno</span>
+        <nav class="footer-links" aria-label="フッターナビゲーション">
+          <a href="../../">← Portal</a>
+          <a href="privacy/">プライバシー</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      const io = new IntersectionObserver(
+        entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } }),
+        { threshold: 0.12 }
+      );
+      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    </script>
+  </body>
+</html>
